@@ -1,5 +1,3 @@
-# Home
-
 ### [Nybles](https://nybles.github.io/) : The blog of [IIIT-Allahabad](https://iiita.ac.in).
 
 ## Resources
