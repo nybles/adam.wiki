@@ -14,7 +14,10 @@ This blog is based on [Jekyll](https://jekyllrb.com). Thus, the directory struct
   Contains the templates to be included in other pages, like header, footer, CSS includes etc.
 
 * **[/assets/](https://github.com/nybles/nybles.github.io/tree/master/assets)**
-  CSS, JS, images etc.
+  Images and other assets for the blog.
+
+* **[/static/](https://github.com/nybles/nybles.github.io/tree/master/static)**
+  CSS, JS, Images for the site.
 
 * **[/categories](https://github.com/nybles/nybles.github.io/tree/master/categories)**
   Categories for the blogs in Markdown format
