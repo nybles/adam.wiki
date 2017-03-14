@@ -4,7 +4,7 @@ We belive that "the whole is larger than the sum of its parts". Hence we invite 
 ![forking](https://github-images.s3.amazonaws.com/help/bootcamp/Bootcamp-Fork.png)
 
 * Head towards the [\_posts directory](https://github.com/nybles/nybles.github.io/tree/master/_posts) (on your own fork).
-* Create a new file for your post, taking [this text](https://raw.githubusercontent.com/nybles.github.io/master/help.md) as reference for the format.
+* Download [this file](https://raw.githubusercontent.com/nybles.github.io/master/template.md) and write your post here.
 * Make sure the filename is like `YYYY-MM-DD-name-of-post.md`.
 
 * Once you are done, [make a pull request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) for your post to be published.
